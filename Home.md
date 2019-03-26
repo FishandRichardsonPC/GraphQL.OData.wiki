@@ -1,1 +1,2 @@
-Welcome to the GraphQL.OData wiki!
+* Usage
+  * [Generating Types](Generating-types)
